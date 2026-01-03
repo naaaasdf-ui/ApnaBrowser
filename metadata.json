@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ApnaBrowser Quantum Core",
+  "description": "An ultra-anonymous, quantum-secured browsing dashboard featuring VPN/Tor integration, anti-detection systems, and a neural-responsive interface.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
